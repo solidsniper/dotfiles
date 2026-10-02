@@ -1,5 +1,5 @@
 /* Colors (gruvbox) */
-@import "wallust-colors.css";
+@import ".config/waybar/wallust-colors.css";
 @define-color black #282828;
 @define-color red #cc241d;
 @define-color green #98971a;
