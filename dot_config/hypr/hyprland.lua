@@ -159,7 +159,7 @@ hl.config({
 })
 
 hl.device({
-	name = "fnatic-gear-fnatic-gear-streak60-keyboard",
+	name = "fnatic-gear-fnatic-gear-streak65-keyboard",
 	kb_layout = "us_qwertz",
 	kb_options = "caps:escape",
 })
